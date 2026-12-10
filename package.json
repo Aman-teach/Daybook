@@ -1,0 +1,29 @@
+{
+  "name": "journal",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test test/*.mjs",
+    "dev": "node server.mjs",
+    "build": "next build --webpack",
+    "start": "NODE_ENV=production node server.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "express": "^5.3.0",
+    "lucide-react": "^1.89.0",
+    "luxon": "^3.7.2",
+    "next": "^16.5.1",
+    "pg": "^8.23.1",
+    "playwright-core": "^1.65.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^3.25.76"
+  }
+}
